@@ -1,0 +1,123 @@
+[
+  {
+    "file": "contacts.html",
+    "sha256": "5b16b9b191a144749961d7ac96d75f4e3d683f33d458778cc22c1944fea13022",
+    "url": "https://validator.w3.org/nu/?out=json",
+    "profile": "HTML Living Standard",
+    "checked_at_utc": "2026-12-04T22:30:32Z",
+    "http_status": 200,
+    "response": "contacts.html.json",
+    "errors": 0,
+    "warnings": 0,
+    "messages": []
+  },
+  {
+    "file": "directions.html",
+    "sha256": "a27354275777c129b9bc815cd8894241d51a9f8105a698a5d183687987230695",
+    "url": "https://validator.w3.org/nu/?out=json",
+    "profile": "HTML Living Standard",
+    "checked_at_utc": "2026-12-04T22:30:35Z",
+    "http_status": 200,
+    "response": "directions.html.json",
+    "errors": 0,
+    "warnings": 0,
+    "messages": []
+  },
+  {
+    "file": "index.html",
+    "sha256": "b671b5a8b155fab3248774ad8a6d95cccfa7f7fe7bd35949d0248aa523d0e987",
+    "url": "https://validator.w3.org/nu/?out=json",
+    "profile": "HTML Living Standard",
+    "checked_at_utc": "2026-12-04T22:30:37Z",
+    "http_status": 200,
+    "response": "index.html.json",
+    "errors": 0,
+    "warnings": 0,
+    "messages": []
+  },
+  {
+    "file": "about.html",
+    "sha256": "932be4557013d6b7377c36d1ace8afdad53c3b67638cc43c5f0d2f2892987c1d",
+    "url": "https://validator.w3.org/nu/?out=json",
+    "profile": "HTML Living Standard",
+    "checked_at_utc": "2026-12-04T22:30:39Z",
+    "http_status": 200,
+    "response": "about.html.json",
+    "errors": 0,
+    "warnings": 0,
+    "messages": []
+  },
+  {
+    "file": "confirmation.html",
+    "sha256": "d7feeb9463924b67a71d14c6fd61be0d23cbd9acd393e08c55bc039856a1ed51",
+    "url": "https://validator.w3.org/nu/?out=json",
+    "profile": "HTML Living Standard",
+    "checked_at_utc": "2026-12-04T22:30:42Z",
+    "http_status": 200,
+    "response": "confirmation.html.json",
+    "errors": 0,
+    "warnings": 0,
+    "messages": []
+  },
+  {
+    "file": "booking.html",
+    "sha256": "27e4c5228a7d76d9ad399aa33a465ad504b3254af0836c58cd8bdacdeb6b5209",
+    "url": "https://validator.w3.org/nu/?out=json",
+    "profile": "HTML Living Standard",
+    "checked_at_utc": "2026-12-04T22:30:45Z",
+    "http_status": 200,
+    "response": "booking.html.json",
+    "errors": 0,
+    "warnings": 0,
+    "messages": []
+  },
+  {
+    "file": "schedule.html",
+    "sha256": "fa513e6bd84f480d987ae0fa27879d0f58eeeb515ad8eb928650d261a2c6ddb7",
+    "url": "https://validator.w3.org/nu/?out=json",
+    "profile": "HTML Living Standard",
+    "checked_at_utc": "2026-12-04T22:30:47Z",
+    "http_status": 200,
+    "response": "schedule.html.json",
+    "errors": 1,
+    "warnings": 0,
+    "messages": [
+      {
+        "type": "error",
+        "lastLine": 22,
+        "lastColumn": 3371,
+        "firstColumn": 3268,
+        "message": "The “aria-label” attribute must not be specified on any “div” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.",
+        "extract": "ousel --> <div id=\"studioCarousel\" class=\"carousel slide\" data-bs-interval=\"false\" aria-label=\"Фотографии студии\"><div c",
+        "hiliteStart": 10,
+        "hiliteLength": 104
+      }
+    ]
+  },
+  {
+    "file": "css/bootstrap.min.css",
+    "sha256": "a31a97d0b41c95bbebb09b7c2329a4c672129f8369d96cb6ad8f638e84250c48",
+    "url": "https://jigsaw.w3.org/css-validator/validator",
+    "profile": "css3",
+    "checked_at_utc": "2026-12-04T22:30:49Z",
+    "first_attempt_failure": "HTTP Error 500: Internal Server Error",
+    "response": "bootstrap.min.css-retry.xml",
+    "errors": 23,
+    "warnings": 588,
+    "http_status": 200,
+    "method": "GET"
+  },
+  {
+    "file": "css/style.css",
+    "sha256": "d5a633c89bc8b7204ec4a5c49f1bb8e785446f9b2396cce765b27af0e2fad569",
+    "url": "https://jigsaw.w3.org/css-validator/validator",
+    "profile": "css3",
+    "checked_at_utc": "2026-12-04T22:30:53Z",
+    "first_attempt_failure": "HTTP Error 500: Internal Server Error",
+    "response": "style.css-retry.xml",
+    "errors": 0,
+    "warnings": 99,
+    "http_status": 200,
+    "method": "GET"
+  }
+]

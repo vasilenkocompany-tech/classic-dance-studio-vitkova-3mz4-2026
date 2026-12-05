@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Classic Dance Studio — учебный проект студии классического танца.">
+<title>Запись на занятие — Classic Dance Studio</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="js/main.js" defer></script>
+</head>
+<body class="page-booking">
+<a class="skip" href="#content">К содержанию</a>
+<header class="site-header"><div class="shell header-inner">
+<a class="wordmark" href="index.html" aria-label="Classic Dance Studio — главная">Classic<span>Dance Studio</span></a>
+<button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false">Меню <span aria-hidden="true">☰</span></button>
+<nav id="navigation" class="navigation" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="about.html">О студии</a><a href="directions.html">Направления</a><a href="schedule.html">Расписание</a><a href="contacts.html">Контакты</a></nav>
+<a class="action small-action" href="booking.html">Записаться<span aria-hidden="true">↗</span></a>
+</div></header>
+<main id="content">
+<section class="section"><div class="shell form-grid"><div><p class="eyebrow">01 / Запись</p><h1>Первый шаг.</h1><p class="intro">Попробуйте классический танец и выберите подходящее направление.</p><p>Это учебный сценарий: форма не отправляет данные на сервер. Используйте вымышленные контакты.</p><img class="" src="img/portrait.webp" alt="Балерины в репетиционном зале" fetchpriority="high" decoding="async"></div><form method="post" id="bookingForm" class="studio-form"><h2>Пробное занятие</h2><label>Имя <input name="name" required maxlength="80" autocomplete="off" placeholder="Тестовое имя"></label><label>Телефон <input type="tel" name="phone" required pattern="[+0-9 \(\)\-]{7,25}" maxlength="25" autocomplete="off" placeholder="+7 900 000 00 00"></label><label>Электронная почта (необязательно)<input type="email" name="email" autocomplete="off" placeholder="test@example.com"></label><label>Направление<select name="direction" required><option value="">Выберите направление</option><option>Классический танец</option><option>Балетная подготовка</option><option>Индивидуальное занятие</option><option>Детская группа</option><option>Подростковая группа</option><option>Взрослая группа</option></select></label><label>Удобное время<input name="time" required maxlength="80" placeholder="Например: среда, 19:00"></label><label>Комментарий (необязательно)<textarea name="comment" maxlength="500" rows="3" placeholder="Ваши пожелания"></textarea></label><label class="check"><input type="checkbox" required><span>Я понимаю, что это учебная запись без отправки данных.</span></label><button class="action primary" type="submit" disabled>Подтвердить запись <span aria-hidden="true">↗</span></button><p class="fine">Контактные данные не передаются и не сохраняются.</p><noscript>Для демонстрационной записи необходимо включить JavaScript.</noscript></form></div></section>
+</main>
+<footer class="site-footer"><div class="shell footer-inner"><div><a class="wordmark" href="index.html">Classic<span>Dance Studio</span></a><p>Искусство движения.</p></div><div class="footer-nav"><a href="directions.html">Направления</a><a href="schedule.html">Расписание</a><a href="contacts.html">Контакты</a></div><div><p>Учебный проект<br>Санкт-Петербург · 2026</p><p class="fine">Демонстрационная студия. Реальные услуги не оказываются.</p></div></div></footer>
+</body></html>

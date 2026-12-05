@@ -1,0 +1,1549 @@
+{
+  "fileKey": "wsQQOpIYCaYJpaXlYcPOKD",
+  "pages": [
+    {
+      "id": "35:24",
+      "name": "01 — Desktop 1920 × 1080",
+      "flows": [
+        {
+          "nodeId": "36:1639",
+          "name": "Classic Dance Studio — Desktop"
+        }
+      ],
+      "frames": [
+        {
+          "id": "36:1639",
+          "name": "Главная / Desktop",
+          "width": 1920,
+          "height": 1080,
+          "texts": 49,
+          "images": 6,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I43:702;46:113",
+              "to": "36:1932",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:702;46:115",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:702;46:117",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:702;46:119",
+              "to": "36:3111",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:702;48:167",
+              "to": "36:2770",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "42:2",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "36:1679",
+              "to": "36:2770",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "42:6",
+              "to": "36:1932",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1359;43:493",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1371;43:505",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1383;43:517",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "42:10",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:727;46:181",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:727;46:183",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:727;46:185",
+              "to": "36:3111",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "36:1932",
+          "name": "О студии / Desktop",
+          "width": 1920,
+          "height": 1080,
+          "texts": 36,
+          "images": 4,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I43:754;43:236",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:754;46:121",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:754;46:125",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:754;46:127",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:754;46:129",
+              "to": "36:3111",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:754;48:171",
+              "to": "36:2770",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "42:14",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:779;43:444",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:779;46:181",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:779;46:183",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:779;46:185",
+              "to": "36:3111",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "36:2145",
+          "name": "Направления / Desktop",
+          "width": 1920,
+          "height": 1080,
+          "texts": 51,
+          "images": 6,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I43:803;43:255",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:803;46:131",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:803;46:133",
+              "to": "36:1932",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:803;46:137",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:803;46:139",
+              "to": "36:3111",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:803;48:175",
+              "to": "36:2770",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1395;43:530",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1413;43:542",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1431;43:554",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1449;43:568",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1469;43:581",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1488;43:593",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:828;43:444",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:828;46:183",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:828;46:185",
+              "to": "36:3111",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "36:2461",
+          "name": "Расписание / Desktop",
+          "width": 1920,
+          "height": 1080,
+          "texts": 59,
+          "images": 1,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I43:852;43:274",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:852;46:141",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:852;46:143",
+              "to": "36:1932",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:852;46:145",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:852;46:149",
+              "to": "36:3111",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:852;48:179",
+              "to": "36:2770",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "36:2528",
+              "to": "36:2770",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "36:2539",
+              "to": "36:2770",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "36:2550",
+              "to": "36:2770",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "36:2561",
+              "to": "36:2770",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "36:2572",
+              "to": "36:2770",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:877;43:444",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:877;46:181",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:877;46:185",
+              "to": "36:3111",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "36:2770",
+          "name": "Запись / Desktop",
+          "width": 1920,
+          "height": 1080,
+          "texts": 38,
+          "images": 1,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I43:901;43:293",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:901;46:151",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:901;46:153",
+              "to": "36:1932",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:901;46:155",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:901;46:157",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:901;46:159",
+              "to": "36:3111",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:966",
+              "to": "44:990",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:968",
+              "to": "44:990",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:970",
+              "to": "44:990",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "36:2825",
+              "to": "44:990",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:972",
+              "to": "44:990",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "36:2840",
+              "to": "44:990",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "42:42",
+              "to": "44:1045",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:926;43:444",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:926;46:181",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:926;46:183",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:926;46:185",
+              "to": "36:3111",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "36:2977",
+          "name": "Подтверждение / Desktop",
+          "width": 1920,
+          "height": 1080,
+          "texts": 25,
+          "images": 0,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I43:950;43:312",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:950;46:161",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:950;46:163",
+              "to": "36:1932",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:950;46:165",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:950;46:167",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:950;46:169",
+              "to": "36:3111",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:950;48:187",
+              "to": "36:2770",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "42:46",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "42:50",
+              "to": "36:2770",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:975;43:444",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:975;46:181",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:975;46:183",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:975;46:185",
+              "to": "36:3111",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "36:3111",
+          "name": "Контакты / Desktop",
+          "width": 1920,
+          "height": 1080,
+          "texts": 32,
+          "images": 1,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I43:999;43:331",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:999;46:171",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:999;46:173",
+              "to": "36:1932",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:999;46:175",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:999;46:177",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:999;48:191",
+              "to": "36:2770",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "42:54",
+              "to": "36:2770",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "42:58",
+              "to": "45:100",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1024;43:444",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1024;46:181",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1024;46:183",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "44:990",
+          "name": "Запись / Desktop / Filled",
+          "width": 1920,
+          "height": 1080,
+          "texts": 38,
+          "images": 1,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I44:992;43:293",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:992;46:151",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:992;46:153",
+              "to": "36:1932",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:992;46:155",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:992;46:157",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:992;46:159",
+              "to": "36:3111",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:992;48:183",
+              "to": "36:2770",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:1041",
+              "to": "36:2977",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1044;43:444",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1044;46:181",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1044;46:183",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1044;46:185",
+              "to": "36:3111",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "44:1045",
+          "name": "Запись / Desktop / Error",
+          "width": 1920,
+          "height": 1080,
+          "texts": 38,
+          "images": 1,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I44:1047;43:293",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1047;46:151",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1047;46:153",
+              "to": "36:1932",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1047;46:155",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1047;46:157",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1047;46:159",
+              "to": "36:3111",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1047;48:183",
+              "to": "36:2770",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:1066",
+              "to": "44:990",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:1069",
+              "to": "44:990",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:1072",
+              "to": "44:990",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:1076",
+              "to": "44:990",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:1083",
+              "to": "44:990",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:1090",
+              "to": "44:990",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1099;43:444",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1099;46:181",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1099;46:183",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1099;46:185",
+              "to": "36:3111",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "45:100",
+          "name": "Контакты / Desktop / Success",
+          "width": 1920,
+          "height": 1080,
+          "texts": 33,
+          "images": 1,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I45:102;43:331",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I45:102;46:171",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I45:102;46:173",
+              "to": "36:1932",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I45:102;46:175",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I45:102;46:177",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I45:102;46:179",
+              "to": "36:3111",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I45:102;48:191",
+              "to": "36:2770",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "45:117",
+              "to": "36:2770",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I45:134;43:444",
+              "to": "36:1639",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I45:134;46:181",
+              "to": "36:2145",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I45:134;46:183",
+              "to": "36:2461",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I45:134;46:185",
+              "to": "36:3111",
+              "action": "NAVIGATE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35:25",
+      "name": "02 — Mobile 375 × 812",
+      "flows": [
+        {
+          "nodeId": "36:1788",
+          "name": "Classic Dance Studio — Mobile"
+        }
+      ],
+      "frames": [
+        {
+          "id": "36:1788",
+          "name": "Главная / Mobile",
+          "width": 375,
+          "height": 812,
+          "texts": 46,
+          "images": 6,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I43:1048;43:352",
+              "to": "45:86",
+              "action": "OVERLAY"
+            },
+            {
+              "from": "I43:1048;48:195",
+              "to": "36:2876",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "42:62",
+              "to": "36:2307",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "36:1822",
+              "to": "36:2876",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "42:66",
+              "to": "36:2041",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1506;43:604",
+              "to": "36:2307",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1518;43:616",
+              "to": "36:2307",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1530;43:628",
+              "to": "36:2307",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "42:70",
+              "to": "36:2617",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1067;46:187",
+              "to": "36:2307",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1067;46:189",
+              "to": "36:2617",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1067;46:191",
+              "to": "36:3196",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "36:2041",
+          "name": "О студии / Mobile",
+          "width": 375,
+          "height": 812,
+          "texts": 33,
+          "images": 4,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I43:1095;43:363",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1095;43:365",
+              "to": "45:86",
+              "action": "OVERLAY"
+            },
+            {
+              "from": "I43:1095;48:199",
+              "to": "36:2876",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "42:74",
+              "to": "36:2307",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1114;43:465",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1114;46:187",
+              "to": "36:2307",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1114;46:189",
+              "to": "36:2617",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1114;46:191",
+              "to": "36:3196",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "36:2307",
+          "name": "Направления / Mobile",
+          "width": 375,
+          "height": 812,
+          "texts": 48,
+          "images": 6,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I43:1139;43:376",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1139;43:378",
+              "to": "45:86",
+              "action": "OVERLAY"
+            },
+            {
+              "from": "I43:1139;48:203",
+              "to": "36:2876",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1542;43:641",
+              "to": "36:2617",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1560;43:653",
+              "to": "36:2617",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1578;43:665",
+              "to": "36:2617",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1596;43:677",
+              "to": "36:2617",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1614;43:689",
+              "to": "36:2617",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1632;43:701",
+              "to": "36:2617",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1158;43:465",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1158;46:189",
+              "to": "36:2617",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1158;46:191",
+              "to": "36:3196",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "36:2617",
+          "name": "Расписание / Mobile",
+          "width": 375,
+          "height": 812,
+          "texts": 57,
+          "images": 1,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I43:1183;43:389",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1183;43:391",
+              "to": "45:86",
+              "action": "OVERLAY"
+            },
+            {
+              "from": "I43:1183;48:207",
+              "to": "36:2876",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "36:2681",
+              "to": "36:2876",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "36:2692",
+              "to": "36:2876",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "36:2703",
+              "to": "36:2876",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "36:2714",
+              "to": "36:2876",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "36:2725",
+              "to": "36:2876",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1202;43:465",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1202;46:187",
+              "to": "36:2307",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1202;46:191",
+              "to": "36:3196",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "36:2876",
+          "name": "Запись / Mobile",
+          "width": 375,
+          "height": 812,
+          "texts": 35,
+          "images": 1,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I43:1227;43:402",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1227;43:404",
+              "to": "45:86",
+              "action": "OVERLAY"
+            },
+            {
+              "from": "44:978",
+              "to": "44:1100",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:980",
+              "to": "44:1100",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:982",
+              "to": "44:1100",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "36:2925",
+              "to": "44:1100",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:984",
+              "to": "44:1100",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "36:2940",
+              "to": "44:1100",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "42:102",
+              "to": "44:1155",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1246;43:465",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1246;46:187",
+              "to": "36:2307",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1246;46:189",
+              "to": "36:2617",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1246;46:191",
+              "to": "36:3196",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "36:3047",
+          "name": "Подтверждение / Mobile",
+          "width": 375,
+          "height": 812,
+          "texts": 22,
+          "images": 0,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I43:1271;43:415",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1271;43:417",
+              "to": "45:86",
+              "action": "OVERLAY"
+            },
+            {
+              "from": "I43:1271;48:215",
+              "to": "36:2876",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "42:106",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "42:110",
+              "to": "36:2876",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1290;43:465",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1290;46:187",
+              "to": "36:2307",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1290;46:189",
+              "to": "36:2617",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1290;46:191",
+              "to": "36:3196",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "36:3196",
+          "name": "Контакты / Mobile",
+          "width": 375,
+          "height": 812,
+          "texts": 29,
+          "images": 1,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I43:1315;43:428",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1315;43:430",
+              "to": "45:86",
+              "action": "OVERLAY"
+            },
+            {
+              "from": "I43:1315;48:219",
+              "to": "36:2876",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "42:114",
+              "to": "36:2876",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "42:118",
+              "to": "45:135",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1334;43:465",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1334;46:187",
+              "to": "36:2307",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I43:1334;46:189",
+              "to": "36:2617",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "44:1100",
+          "name": "Запись / Mobile / Filled",
+          "width": 375,
+          "height": 812,
+          "texts": 35,
+          "images": 1,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I44:1102;43:402",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1102;43:404",
+              "to": "45:86",
+              "action": "OVERLAY"
+            },
+            {
+              "from": "I44:1102;48:211",
+              "to": "36:2876",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:1151",
+              "to": "36:3047",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1154;43:465",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1154;46:187",
+              "to": "36:2307",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1154;46:189",
+              "to": "36:2617",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1154;46:191",
+              "to": "36:3196",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "44:1155",
+          "name": "Запись / Mobile / Error",
+          "width": 375,
+          "height": 812,
+          "texts": 35,
+          "images": 1,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I44:1157;43:402",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1157;43:404",
+              "to": "45:86",
+              "action": "OVERLAY"
+            },
+            {
+              "from": "I44:1157;48:211",
+              "to": "36:2876",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:1176",
+              "to": "44:1100",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:1179",
+              "to": "44:1100",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:1182",
+              "to": "44:1100",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:1186",
+              "to": "44:1100",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:1193",
+              "to": "44:1100",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "44:1200",
+              "to": "44:1100",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1209;43:465",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1209;46:187",
+              "to": "36:2307",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1209;46:189",
+              "to": "36:2617",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I44:1209;46:191",
+              "to": "36:3196",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "45:86",
+          "name": "Меню / Mobile",
+          "width": 375,
+          "height": 812,
+          "texts": 7,
+          "images": 0,
+          "missingFonts": 0,
+          "scroll": "NONE",
+          "edges": [
+            {
+              "from": "46:193",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "46:195",
+              "to": "36:2041",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "46:197",
+              "to": "36:2307",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "46:199",
+              "to": "36:2617",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "46:201",
+              "to": "36:3196",
+              "action": "NAVIGATE"
+            }
+          ]
+        },
+        {
+          "id": "45:135",
+          "name": "Контакты / Mobile / Success",
+          "width": 375,
+          "height": 812,
+          "texts": 30,
+          "images": 1,
+          "missingFonts": 0,
+          "scroll": "VERTICAL",
+          "edges": [
+            {
+              "from": "I45:137;43:428",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I45:137;43:430",
+              "to": "45:86",
+              "action": "OVERLAY"
+            },
+            {
+              "from": "I45:137;48:219",
+              "to": "36:2876",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "45:152",
+              "to": "36:2876",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I45:169;43:465",
+              "to": "36:1788",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I45:169;46:187",
+              "to": "36:2307",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I45:169;46:189",
+              "to": "36:2617",
+              "action": "NAVIGATE"
+            },
+            {
+              "from": "I45:169;46:191",
+              "to": "36:3196",
+              "action": "NAVIGATE"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "components": [
+    {
+      "id": "40:2",
+      "name": "Action",
+      "variants": 18
+    },
+    {
+      "id": "43:20",
+      "name": "Logo",
+      "variants": 2
+    },
+    {
+      "id": "43:213",
+      "name": "Header",
+      "variants": 14
+    },
+    {
+      "id": "43:438",
+      "name": "Footer",
+      "variants": 2
+    },
+    {
+      "id": "43:482",
+      "name": "ProgramCard",
+      "variants": 18
+    },
+    {
+      "id": "44:87",
+      "name": "Field",
+      "variants": 3
+    },
+    {
+      "id": "46:86",
+      "name": "NavigationLink",
+      "variants": 12
+    },
+    {
+      "id": "47:127",
+      "name": "GalleryControl",
+      "variants": 6
+    },
+    {
+      "id": "47:223",
+      "name": "Gallery",
+      "variants": 8
+    }
+  ],
+  "prototypeNote": "Fields demonstrate preset test states; browser input validation is implemented on the website."
+}
