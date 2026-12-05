@@ -1,0 +1,5 @@
+{
+  "booking.html": "The read operation timed out",
+  "schedule.html": "HTTP Error 503: Service Unavailable",
+  "note": "Unchanged booking and schedule source hashes match the earlier successful checks retained in summary.json; changed contacts.html was revalidated successfully."
+}
