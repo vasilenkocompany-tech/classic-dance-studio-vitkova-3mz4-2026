@@ -1,7 +1,7 @@
 {
   "phase": "live",
   "browser": "151.0.7922.34",
-  "checkedAt": "2026-12-05T22:04:55.515Z",
+  "checkedAt": "2026-12-05T22:10:33.143Z",
   "results": [
     {
       "page": "index",
@@ -193,14 +193,7 @@
       "width": 1920,
       "title": "Контакты — Classic Dance Studio",
       "scrollWidth": 1920,
-      "images": [
-        {
-          "src": "img/rehearsal.webp",
-          "ok": true,
-          "alt": "Зал классической хореографии",
-          "dimensions": true
-        }
-      ],
+      "images": [],
       "h1": 1,
       "invalidPatterns": []
     },
@@ -394,14 +387,7 @@
       "width": 375,
       "title": "Контакты — Classic Dance Studio",
       "scrollWidth": 375,
-      "images": [
-        {
-          "src": "img/rehearsal.webp",
-          "ok": true,
-          "alt": "Зал классической хореографии",
-          "dimensions": true
-        }
-      ],
+      "images": [],
       "h1": 1,
       "invalidPatterns": []
     }
