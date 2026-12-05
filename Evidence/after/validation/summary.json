@@ -1,10 +1,10 @@
 [
   {
     "file": "contacts.html",
-    "sha256": "f462de50e47fbd626f0adc1852ff3af1a2870691b2ee27f5bcc02328a288e3fd",
+    "sha256": "010c0603cb43545961a8ef5ecf9edaabdc6339cf5e841ee90977cc1cb689b606",
     "url": "https://validator.w3.org/nu/?out=json",
     "profile": "HTML Living Standard",
-    "checked_at_utc": "2026-12-05T21:57:39Z",
+    "checked_at_utc": "2026-12-05T22:04:07Z",
     "http_status": 200,
     "response": "contacts.html.json",
     "errors": 0,
