@@ -27,7 +27,7 @@
     "img/rehearsal.webp": "f1d3da49d0be50957695e5b1f5077789a2dd5d4a9fdccd90fc8f4c7634aacc0f"
   },
   "after": {
-    "contacts.html": "c5062d9a8e0e2c2a3147c0095939b10ace36b10b194aa3f668d6450c4a21ac24",
+    "contacts.html": "f462de50e47fbd626f0adc1852ff3af1a2870691b2ee27f5bcc02328a288e3fd",
     "directions.html": "2e5c6545a97f8f516175a1c4d8c8b2637b00dc26464e6af2440063fdb34518ac",
     "index.html": "f49074ec6644c6b9f60d33e007442a3d4f47eb08191f6fd3f3cc8fce131c5438",
     "about.html": "a3cae7235cc33c4e10e5ccebb0d56de4b08efc24ff8a8784d79ed21fb944ee30",
@@ -35,7 +35,7 @@
     "booking.html": "8161d765c64273783718858fd53dba47a3a99d2b4899bf0362015c75a89320b8",
     "schedule.html": "aea0a96e09f83cb4b9dc4c390b73ddfad851b14762c96dbe9662778392e8fc30",
     "BOOTSTRAP-LICENSE.txt": "d3a30170f5965019aa89872320625fa76905a9df4fc1f828fa835dd064399116",
-    "README.md": "e7e917deed4cd471739b39f5de6e64e983ae968cb4ebc1f957b713bd6a5a6c00",
+    "README.md": "133a6fc35025cb21fefe405a0ffd6f1b9093947b8123f35d16a5b9fc160b54f2",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "css/bootstrap.min.css": "a31a97d0b41c95bbebb09b7c2329a4c672129f8369d96cb6ad8f638e84250c48",
     "css/style.css": "58587c4fb69c17894176c615c22370cb18a81bf0b15db66f365e0c1092008344",
@@ -58,12 +58,12 @@
     "fonts/Lora-Regular.ttf": "822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7"
   },
   "deliverables": {
-    "Validation_Виткова А.А._3-МЗ-4.docx": "d1165d0bd032338ad0adb9eef5379f6ccfb9d0dff86431b1a7880472cff291ae",
-    "Wireframe_Виткова А.А._3-МЗ-4.pdf": "5c47fc838f0b43febef335c5b23f83a4bd97a3e1ca30692a0203e69a2f32b890",
-    "Figma_Виткова А.А._3-МЗ-4.fig": "65e826ec4293c5ebdd8a985099ac6c00d170e9f8c5c79a651b0c4210500f6cd0",
-    "ТЗ_Виткова А.А._3-МЗ-4.docx": "ec599c4c42aaa7a2c2947f696ddb70e906080ff77ed7b2df49af08ac5d74b924",
-    "Site_Виткова А.А._3-МЗ-4.zip": "332c80c88cf748aa872f35ac829eb66841879610d3c45ac858a565d3523cce7a",
-    "Мудборд_Виткова А.А._3-МЗ-4.pdf": "98d1ba5b0bdbd19edc8f6eb160f8b8aaea66d02944840538b43d122c5bc2da74"
+    "Validation_Виткова А.А._3-МЗ-4.docx": "036058d9687f2a45ebdd5208d0e49ac5f72c158d8f94eba4c5d7f9e1e17fd872",
+    "Wireframe_Виткова А.А._3-МЗ-4.pdf": "0addb6128e7321fedc85a16950ff2cb795ef452da40815b94fd64cfd8b307043",
+    "Figma_Виткова А.А._3-МЗ-4.fig": "42c55a01331e2766e711ea967738b2c42507fd39739b0a57d647c0777b05d995",
+    "ТЗ_Виткова А.А._3-МЗ-4.docx": "27b22a68f82b0b9294f9f369499b9c4a287f3efa50b82db5ae4d8470b6dd9acb",
+    "Site_Виткова А.А._3-МЗ-4.zip": "234980429146f813c2c53706e390f70fb020ee77ef5776c43998964e3bdfb0ae",
+    "Мудборд_Виткова А.А._3-МЗ-4.pdf": "3fe1af43550fe84a364077e0c654021f8032b8f10ccbe5f9078ea76625756fe7"
   },
   "links": {
     "Links_Виткова А.А._3-МЗ-4.docx": "69083ffaee05d356690e4d6efc86145827b0831907f514b4b07995847f3e7cab",
