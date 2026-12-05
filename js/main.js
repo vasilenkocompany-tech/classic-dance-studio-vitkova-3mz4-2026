@@ -62,11 +62,11 @@ function prepareForm(form) {
   const validate = field => {
     field.setCustomValidity('');
     if (field.type !== 'checkbox' && field.required && !field.value.trim()) {
-      field.setCustomValidity('Заполните это поле. Одних пробелов недостаточно.');
+      field.setCustomValidity('Заполните это поле; Одних пробелов недостаточно');
     } else if (field.name === 'phone' && !/^[\s()+\d-]{7,25}$/.test(field.value)) {
-      field.setCustomValidity('Укажите телефон цифрами; допустимы +, пробелы, скобки и дефис.');
+      field.setCustomValidity('Укажите телефон цифрами; допустимы +, пробелы, скобки и дефис');
     } else if (field.name === 'phone' && (field.value.replace(/\D/g, '').length < 7 || field.value.replace(/\D/g, '').length > 15)) {
-      field.setCustomValidity('Укажите от 7 до 15 цифр номера телефона.');
+      field.setCustomValidity('Укажите от 7 до 15 цифр номера телефона');
     }
     return field.validity.valid;
   };
@@ -74,8 +74,8 @@ function prepareForm(form) {
     const error = document.getElementById(field.id + '-error');
     if (!error) return;
     let message = field.validationMessage;
-    if (field.validity.valueMissing) message = field.type === 'checkbox' ? 'Подтвердите, что понимаете учебный характер записи.' : 'Заполните это поле.';
-    if (field.validity.typeMismatch) message = 'Укажите электронную почту в формате name@example.com.';
+    if (field.validity.valueMissing) message = field.type === 'checkbox' ? 'Подтвердите, что понимаете учебный характер записи' : 'Заполните это поле';
+    if (field.validity.typeMismatch) message = 'Укажите электронную почту в формате name@example.com';
     error.textContent = field.validity.valid ? '' : message;
     field.setAttribute('aria-invalid', String(!field.validity.valid));
   };
@@ -124,8 +124,8 @@ if (confirmation) {
   if (confirmed) {
     document.querySelector('.success-mark').setAttribute('aria-hidden', 'true');
     confirmation.textContent = 'Тестовая запись завершена';
-    document.querySelector('#confirm-message').textContent = 'Спасибо! Вы завершили демонстрационный сценарий записи.';
-    document.querySelector('#confirm-detail').textContent = 'Контактные данные не отправлялись. Реальное занятие не забронировано.';
+    document.querySelector('#confirm-message').textContent = 'Спасибо! Вы завершили демонстрационный сценарий записи';
+    document.querySelector('#confirm-detail').textContent = 'Контактные данные не отправлялись; Реальное занятие не забронировано';
   }
 }
 
@@ -138,6 +138,6 @@ if (contactForm) {
     contactForm.reset();
     contactForm.querySelectorAll('[aria-invalid]').forEach(field => field.removeAttribute('aria-invalid'));
     contactForm.querySelectorAll('.field-error').forEach(error => { error.textContent = ''; });
-    document.querySelector('#contact-status').textContent = 'Тестовое сообщение обработано. Данные не отправлялись.';
+    document.querySelector('#contact-status').textContent = 'Тестовое сообщение обработано; Данные не отправлялись';
   });
 }
