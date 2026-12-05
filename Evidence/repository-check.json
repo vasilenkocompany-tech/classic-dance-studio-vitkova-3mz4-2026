@@ -1,0 +1,17 @@
+{
+  "repository": {
+    "html_url": "https://github.com/vasilenkocompany-tech/classic-dance-studio-vitkova-3mz4-2026",
+    "private": false,
+    "default_branch": "main",
+    "size": 0,
+    "has_pages": false
+  },
+  "tree_sha": "e6318d43b3e075acb59186902c7390f88efa3030",
+  "file_count": 187,
+  "required_files": {
+    "index.html": true,
+    "README.md": true,
+    "Files_Виткова А.А._3-МЗ-4/Figma_Виткова А.А._3-МЗ-4.fig": true,
+    "Files_Виткова А.А._3-МЗ-4/Validation_Виткова А.А._3-МЗ-4.docx": true
+  }
+}

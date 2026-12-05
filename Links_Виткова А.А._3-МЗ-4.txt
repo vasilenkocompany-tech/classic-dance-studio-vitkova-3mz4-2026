@@ -1,0 +1,14 @@
+Classic Dance Studio
+Виткова Алина Алексеевна, 3-МЗ-4, 2026
+
+Сайт GitHub Pages
+https://vasilenkocompany-tech.github.io/classic-dance-studio-vitkova-3mz4-2026/
+
+Публичный репозиторий
+https://github.com/vasilenkocompany-tech/classic-dance-studio-vitkova-3mz4-2026
+
+Папка файлов для сдачи
+https://github.com/vasilenkocompany-tech/classic-dance-studio-vitkova-3mz4-2026/tree/main/Files_%D0%92%D0%B8%D1%82%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%90.%D0%90._3-%D0%9C%D0%97-4
+
+Макет Figma Design
+https://www.figma.com/design/wsQQOpIYCaYJpaXlYcPOKD?node-id=36-1639

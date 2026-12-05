@@ -1,0 +1,446 @@
+{
+  "phase": "live",
+  "browser": "151.0.7922.34",
+  "checkedAt": "2026-12-05T21:25:27.141Z",
+  "results": [
+    {
+      "page": "index",
+      "width": 1920,
+      "title": "Главная — Classic Dance Studio",
+      "scrollWidth": 1920,
+      "images": [
+        {
+          "src": "img/hero.webp",
+          "ok": true,
+          "alt": "Балерины на сцене",
+          "dimensions": true
+        },
+        {
+          "src": "img/studio.webp",
+          "ok": true,
+          "alt": "Танцовщицы за кулисами",
+          "dimensions": true
+        },
+        {
+          "src": "img/class.webp",
+          "ok": true,
+          "alt": "Классический танец",
+          "dimensions": true
+        },
+        {
+          "src": "img/stage.webp",
+          "ok": true,
+          "alt": "Балетная подготовка",
+          "dimensions": true
+        },
+        {
+          "src": "img/solo.webp",
+          "ok": true,
+          "alt": "Индивидуальные уроки",
+          "dimensions": true
+        },
+        {
+          "src": "img/rehearsal.webp",
+          "ok": true,
+          "alt": "Репетиционный зал",
+          "dimensions": true
+        }
+      ],
+      "h1": 1,
+      "invalidPatterns": []
+    },
+    {
+      "page": "about",
+      "width": 1920,
+      "title": "О студии — Classic Dance Studio",
+      "scrollWidth": 1920,
+      "images": [
+        {
+          "src": "img/class.webp",
+          "ok": true,
+          "alt": "Балерины готовятся к выступлению",
+          "dimensions": true
+        },
+        {
+          "src": "img/barre.webp",
+          "ok": true,
+          "alt": "Балерины у станка",
+          "dimensions": true
+        },
+        {
+          "src": "img/group.webp",
+          "ok": true,
+          "alt": "Групповая репетиция",
+          "dimensions": true
+        },
+        {
+          "src": "img/solo.webp",
+          "ok": true,
+          "alt": "Сольный танец",
+          "dimensions": true
+        }
+      ],
+      "h1": 1,
+      "invalidPatterns": []
+    },
+    {
+      "page": "directions",
+      "width": 1920,
+      "title": "Направления — Classic Dance Studio",
+      "scrollWidth": 1920,
+      "images": [
+        {
+          "src": "img/barre.webp",
+          "ok": true,
+          "alt": "Детские группы",
+          "dimensions": true
+        },
+        {
+          "src": "img/group.webp",
+          "ok": true,
+          "alt": "Подростковые группы",
+          "dimensions": true
+        },
+        {
+          "src": "img/stage.webp",
+          "ok": true,
+          "alt": "Взрослые группы",
+          "dimensions": true
+        },
+        {
+          "src": "img/solo.webp",
+          "ok": true,
+          "alt": "Индивидуальные уроки",
+          "dimensions": true
+        },
+        {
+          "src": "img/class.webp",
+          "ok": true,
+          "alt": "Балетная подготовка",
+          "dimensions": true
+        },
+        {
+          "src": "img/backstage.webp",
+          "ok": true,
+          "alt": "Подготовка к выступлениям",
+          "dimensions": true
+        }
+      ],
+      "h1": 1,
+      "invalidPatterns": []
+    },
+    {
+      "page": "schedule",
+      "width": 1920,
+      "title": "Расписание — Classic Dance Studio",
+      "scrollWidth": 1920,
+      "images": [
+        {
+          "src": "img/hero.webp",
+          "ok": true,
+          "alt": "Классическая хореография",
+          "dimensions": true
+        },
+        {
+          "src": "img/class.webp",
+          "ok": true,
+          "alt": "Подготовка к выступлению",
+          "dimensions": true
+        },
+        {
+          "src": "img/rehearsal.webp",
+          "ok": true,
+          "alt": "Репетиционный зал",
+          "dimensions": true
+        },
+        {
+          "src": "img/stage.webp",
+          "ok": true,
+          "alt": "Сценическая выразительность",
+          "dimensions": true
+        }
+      ],
+      "h1": 1,
+      "invalidPatterns": []
+    },
+    {
+      "page": "booking",
+      "width": 1920,
+      "title": "Запись на занятие — Classic Dance Studio",
+      "scrollWidth": 1920,
+      "images": [
+        {
+          "src": "img/portrait.webp",
+          "ok": true,
+          "alt": "Балерины в репетиционном зале",
+          "dimensions": true
+        }
+      ],
+      "h1": 1,
+      "invalidPatterns": []
+    },
+    {
+      "page": "confirmation",
+      "width": 1920,
+      "title": "Подтверждение записи — Classic Dance Studio",
+      "scrollWidth": 1920,
+      "images": [],
+      "h1": 1,
+      "invalidPatterns": []
+    },
+    {
+      "page": "contacts",
+      "width": 1920,
+      "title": "Контакты — Classic Dance Studio",
+      "scrollWidth": 1920,
+      "images": [
+        {
+          "src": "img/rehearsal.webp",
+          "ok": true,
+          "alt": "Зал классической хореографии",
+          "dimensions": true
+        }
+      ],
+      "h1": 1,
+      "invalidPatterns": []
+    },
+    {
+      "page": "index",
+      "width": 375,
+      "title": "Главная — Classic Dance Studio",
+      "scrollWidth": 375,
+      "images": [
+        {
+          "src": "img/hero.webp",
+          "ok": true,
+          "alt": "Балерины на сцене",
+          "dimensions": true
+        },
+        {
+          "src": "img/studio.webp",
+          "ok": true,
+          "alt": "Танцовщицы за кулисами",
+          "dimensions": true
+        },
+        {
+          "src": "img/class.webp",
+          "ok": true,
+          "alt": "Классический танец",
+          "dimensions": true
+        },
+        {
+          "src": "img/stage.webp",
+          "ok": true,
+          "alt": "Балетная подготовка",
+          "dimensions": true
+        },
+        {
+          "src": "img/solo.webp",
+          "ok": true,
+          "alt": "Индивидуальные уроки",
+          "dimensions": true
+        },
+        {
+          "src": "img/rehearsal.webp",
+          "ok": true,
+          "alt": "Репетиционный зал",
+          "dimensions": true
+        }
+      ],
+      "h1": 1,
+      "invalidPatterns": []
+    },
+    {
+      "page": "about",
+      "width": 375,
+      "title": "О студии — Classic Dance Studio",
+      "scrollWidth": 375,
+      "images": [
+        {
+          "src": "img/class.webp",
+          "ok": true,
+          "alt": "Балерины готовятся к выступлению",
+          "dimensions": true
+        },
+        {
+          "src": "img/barre.webp",
+          "ok": true,
+          "alt": "Балерины у станка",
+          "dimensions": true
+        },
+        {
+          "src": "img/group.webp",
+          "ok": true,
+          "alt": "Групповая репетиция",
+          "dimensions": true
+        },
+        {
+          "src": "img/solo.webp",
+          "ok": true,
+          "alt": "Сольный танец",
+          "dimensions": true
+        }
+      ],
+      "h1": 1,
+      "invalidPatterns": []
+    },
+    {
+      "page": "directions",
+      "width": 375,
+      "title": "Направления — Classic Dance Studio",
+      "scrollWidth": 375,
+      "images": [
+        {
+          "src": "img/barre.webp",
+          "ok": true,
+          "alt": "Детские группы",
+          "dimensions": true
+        },
+        {
+          "src": "img/group.webp",
+          "ok": true,
+          "alt": "Подростковые группы",
+          "dimensions": true
+        },
+        {
+          "src": "img/stage.webp",
+          "ok": true,
+          "alt": "Взрослые группы",
+          "dimensions": true
+        },
+        {
+          "src": "img/solo.webp",
+          "ok": true,
+          "alt": "Индивидуальные уроки",
+          "dimensions": true
+        },
+        {
+          "src": "img/class.webp",
+          "ok": true,
+          "alt": "Балетная подготовка",
+          "dimensions": true
+        },
+        {
+          "src": "img/backstage.webp",
+          "ok": true,
+          "alt": "Подготовка к выступлениям",
+          "dimensions": true
+        }
+      ],
+      "h1": 1,
+      "invalidPatterns": []
+    },
+    {
+      "page": "schedule",
+      "width": 375,
+      "title": "Расписание — Classic Dance Studio",
+      "scrollWidth": 375,
+      "images": [
+        {
+          "src": "img/hero.webp",
+          "ok": true,
+          "alt": "Классическая хореография",
+          "dimensions": true
+        },
+        {
+          "src": "img/class.webp",
+          "ok": true,
+          "alt": "Подготовка к выступлению",
+          "dimensions": true
+        },
+        {
+          "src": "img/rehearsal.webp",
+          "ok": true,
+          "alt": "Репетиционный зал",
+          "dimensions": true
+        },
+        {
+          "src": "img/stage.webp",
+          "ok": true,
+          "alt": "Сценическая выразительность",
+          "dimensions": true
+        }
+      ],
+      "h1": 1,
+      "invalidPatterns": []
+    },
+    {
+      "page": "booking",
+      "width": 375,
+      "title": "Запись на занятие — Classic Dance Studio",
+      "scrollWidth": 375,
+      "images": [
+        {
+          "src": "img/portrait.webp",
+          "ok": true,
+          "alt": "Балерины в репетиционном зале",
+          "dimensions": true
+        }
+      ],
+      "h1": 1,
+      "invalidPatterns": []
+    },
+    {
+      "page": "confirmation",
+      "width": 375,
+      "title": "Подтверждение записи — Classic Dance Studio",
+      "scrollWidth": 375,
+      "images": [],
+      "h1": 1,
+      "invalidPatterns": []
+    },
+    {
+      "page": "contacts",
+      "width": 375,
+      "title": "Контакты — Classic Dance Studio",
+      "scrollWidth": 375,
+      "images": [
+        {
+          "src": "img/rehearsal.webp",
+          "ok": true,
+          "alt": "Зал классической хореографии",
+          "dimensions": true
+        }
+      ],
+      "h1": 1,
+      "invalidPatterns": []
+    }
+  ],
+  "tests": [
+    {
+      "name": "Мобильное меню: открыть, Escape, переход",
+      "pass": true
+    },
+    {
+      "name": "Фильтры расписания и перенос выбранного занятия",
+      "pass": true
+    },
+    {
+      "name": "Слайдер Bootstrap: вперёд и назад",
+      "pass": true
+    },
+    {
+      "name": "Форма: пустые поля заблокированы",
+      "pass": true
+    },
+    {
+      "name": "Форма: имя из пробелов заблокировано",
+      "pass": true
+    },
+    {
+      "name": "Форма: короткий телефон и некорректный email заблокированы",
+      "pass": true
+    },
+    {
+      "name": "Форма: корректная запись и обновление подтверждения",
+      "pass": true
+    },
+    {
+      "name": "Контактная форма: валидные тестовые данные",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "linksChecked": 24
+}

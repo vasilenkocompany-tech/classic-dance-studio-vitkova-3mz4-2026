@@ -29,7 +29,7 @@
   "after": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "BOOTSTRAP-LICENSE.txt": "d3a30170f5965019aa89872320625fa76905a9df4fc1f828fa835dd064399116",
-    "README.md": "17f9955793a8f7ef2f9b765024bd5286b1caa6602f38612c56d3986fd9ba085c",
+    "README.md": "484f3a33495ce11658ea5b479dc74053a0e9fdd1043e7815b5accc6cb479213c",
     "about.html": "3622def024563c931b32fdcebbdc4d5e900cd25d3f6420e5345d56929be26414",
     "booking.html": "ea02f2f5055c65e822830b4cb647bfd4374c29e5c75a1984c1aabe0f232ea065",
     "confirmation.html": "e716ed635a75234624db9aac4b7ac097057eaf7f956ad70be023cb6a700b125a",
@@ -59,10 +59,14 @@
   },
   "deliverables": {
     "Figma_Виткова А.А._3-МЗ-4.fig": "bf210c33ed66ecf54ace6cf1e307f3269368f685a8dfb660f772c645ed09ca59",
-    "Site_Виткова А.А._3-МЗ-4.zip": "a63744a76038711d6996cbd076294fbbc5122950c3938e9c2b55fdfebd0b02e5",
-    "Validation_Виткова А.А._3-МЗ-4.docx": "219ed286046a43f0937b8a842ced1fe307fdebc0efb77d92408c59fe8af6d91f",
-    "Wireframe_Виткова А.А._3-МЗ-4.pdf": "5af73dbd8ca5d88e3b96e5667261f53dd780df2e7a8f47c9054f45d6a62ff58e",
-    "Мудборд_Виткова А.А._3-МЗ-4.pdf": "43c84791e61608c9b32ddd220b3ae44bfb2a9ff3a7dcc27ba11e1b175072e65c",
-    "ТЗ_Виткова А.А._3-МЗ-4.docx": "8ddbce3d6a0daf58bedaf2383948e90eb625dda863bfab1e0e511948cb430cf4"
+    "Site_Виткова А.А._3-МЗ-4.zip": "3492895d0fce54f0f5586472e02a514d95a1ffc062abbe3cc9e2a74501ede61d",
+    "Validation_Виткова А.А._3-МЗ-4.docx": "235543e8c42d7115552d53ec9acf95815310e8413ce80eb35a2879c327b3228d",
+    "Wireframe_Виткова А.А._3-МЗ-4.pdf": "c8efe15ad89bec11673ea8a74bf4a89b2bc27aed0159301718f83ad11132d92d",
+    "Мудборд_Виткова А.А._3-МЗ-4.pdf": "c5b7c7610dba41a368b02c7f53eeb5c6f13ccb43d010cd63f985f91037abdd18",
+    "ТЗ_Виткова А.А._3-МЗ-4.docx": "2c178f77527a593159566f502113ea991928531ac3fe2e1cdea75d2fe9d9c0ff"
+  },
+  "links": {
+    "Links_Виткова А.А._3-МЗ-4.docx": "69083ffaee05d356690e4d6efc86145827b0831907f514b4b07995847f3e7cab",
+    "Links_Виткова А.А._3-МЗ-4.txt": "ae61a9374623ad835772ee832c85cc224252fa9f7d2405d64ba3bfbc26b4104a"
   }
 }

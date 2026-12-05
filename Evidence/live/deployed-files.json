@@ -1,0 +1,174 @@
+{
+  "checked_at_utc": "2026-12-05T21:25:29Z",
+  "base_url": "https://vasilenkocompany-tech.github.io/classic-dance-studio-vitkova-3mz4-2026/",
+  "files": [
+    {
+      "file": ".nojekyll",
+      "http_status": 200,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches_local": true
+    },
+    {
+      "file": "BOOTSTRAP-LICENSE.txt",
+      "http_status": 200,
+      "sha256": "d3a30170f5965019aa89872320625fa76905a9df4fc1f828fa835dd064399116",
+      "matches_local": true
+    },
+    {
+      "file": "about.html",
+      "http_status": 200,
+      "sha256": "3622def024563c931b32fdcebbdc4d5e900cd25d3f6420e5345d56929be26414",
+      "matches_local": true
+    },
+    {
+      "file": "booking.html",
+      "http_status": 200,
+      "sha256": "ea02f2f5055c65e822830b4cb647bfd4374c29e5c75a1984c1aabe0f232ea065",
+      "matches_local": true
+    },
+    {
+      "file": "confirmation.html",
+      "http_status": 200,
+      "sha256": "e716ed635a75234624db9aac4b7ac097057eaf7f956ad70be023cb6a700b125a",
+      "matches_local": true
+    },
+    {
+      "file": "contacts.html",
+      "http_status": 200,
+      "sha256": "e5da659670a846c49227d03bc8b67b5f80fb9992ec411f000cc26aa744d6dd0a",
+      "matches_local": true
+    },
+    {
+      "file": "css/bootstrap.min.css",
+      "http_status": 200,
+      "sha256": "a31a97d0b41c95bbebb09b7c2329a4c672129f8369d96cb6ad8f638e84250c48",
+      "matches_local": true
+    },
+    {
+      "file": "css/style.css",
+      "http_status": 200,
+      "sha256": "58587c4fb69c17894176c615c22370cb18a81bf0b15db66f365e0c1092008344",
+      "matches_local": true
+    },
+    {
+      "file": "directions.html",
+      "http_status": 200,
+      "sha256": "1de32bb8c2af517f77ffab2a59e67694c62268d4f513bda974b9f4defad0d8c9",
+      "matches_local": true
+    },
+    {
+      "file": "fonts/Arimo-OFL.txt",
+      "http_status": 200,
+      "sha256": "11cce536cd2f3864d767003af5dcd739e2e15818cf2279b6175edeadd3960992",
+      "matches_local": true
+    },
+    {
+      "file": "fonts/Arimo-Regular.ttf",
+      "http_status": 200,
+      "sha256": "e43898b143ec826ac8cb4034816458a7047fbe0836558de2a1f8c6223ae3e0ca",
+      "matches_local": true
+    },
+    {
+      "file": "fonts/Lora-Italic.ttf",
+      "http_status": 200,
+      "sha256": "22d8d8854b53807aa664ca34f2031a9ed57a1d0dea296b8b96cdd3aad937a2b3",
+      "matches_local": true
+    },
+    {
+      "file": "fonts/Lora-OFL.txt",
+      "http_status": 200,
+      "sha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716",
+      "matches_local": true
+    },
+    {
+      "file": "fonts/Lora-Regular.ttf",
+      "http_status": 200,
+      "sha256": "822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7",
+      "matches_local": true
+    },
+    {
+      "file": "img/backstage.webp",
+      "http_status": 200,
+      "sha256": "57e5d9a44d7929cf39ca7bcabd7b94a0a05904d0cbea25089c5126b49a0dd081",
+      "matches_local": true
+    },
+    {
+      "file": "img/barre.webp",
+      "http_status": 200,
+      "sha256": "9a80deffce037ec8fdf30d6c4987ea2fb596b1c53dcc7a306ac4013008d0d9bd",
+      "matches_local": true
+    },
+    {
+      "file": "img/class.webp",
+      "http_status": 200,
+      "sha256": "7d5da8d47c296c847061d5df7d04357b4e080e14eb19cdae5a5ee1ddf4f7fddb",
+      "matches_local": true
+    },
+    {
+      "file": "img/group.webp",
+      "http_status": 200,
+      "sha256": "be630e523b71648e4b7a93a10a802646f6815787442d01776cce54ec537d0702",
+      "matches_local": true
+    },
+    {
+      "file": "img/hero.webp",
+      "http_status": 200,
+      "sha256": "4a757ece57d7c2fdf1dca3f7cd9145baac767878db1eeaf23308c8f31b51f374",
+      "matches_local": true
+    },
+    {
+      "file": "img/portrait.webp",
+      "http_status": 200,
+      "sha256": "eb135c39ff5df66b77d3dcdbdf58d4d4be508335028e61b4d3c2a6896c3ee743",
+      "matches_local": true
+    },
+    {
+      "file": "img/rehearsal.webp",
+      "http_status": 200,
+      "sha256": "f1d3da49d0be50957695e5b1f5077789a2dd5d4a9fdccd90fc8f4c7634aacc0f",
+      "matches_local": true
+    },
+    {
+      "file": "img/solo.webp",
+      "http_status": 200,
+      "sha256": "305cf9ca52509f3bb90ff6845b708c091a3853cc7cf657ed81adafb587de0ce0",
+      "matches_local": true
+    },
+    {
+      "file": "img/stage.webp",
+      "http_status": 200,
+      "sha256": "53ebaed84e4ca4a747c124c43a8372f353becfc38434dcb33661cc7a0db8c12a",
+      "matches_local": true
+    },
+    {
+      "file": "img/studio.webp",
+      "http_status": 200,
+      "sha256": "f7f9a7c8a980a9be43ef0c8cf06f1946fe332377c86f52cc22cf4ded6669121c",
+      "matches_local": true
+    },
+    {
+      "file": "index.html",
+      "http_status": 200,
+      "sha256": "31f2a69068a24251459da9f5b0dbc738731df634be6bde7758f2ae32b3905e86",
+      "matches_local": true
+    },
+    {
+      "file": "js/bootstrap.bundle.min.js",
+      "http_status": 200,
+      "sha256": "cb789b7cec81aa580177e1b3c0561011539974d243d3a1de0d78a1a278015cab",
+      "matches_local": true
+    },
+    {
+      "file": "js/main.js",
+      "http_status": 200,
+      "sha256": "4901db91f21b4548ae963e46d37951851c53372ab66604b9fc83fc8c2f854801",
+      "matches_local": true
+    },
+    {
+      "file": "schedule.html",
+      "http_status": 200,
+      "sha256": "bd23ce0392afbc03199a0e64bb8e1d495e9f4dfcf19b8a02603f8b8b528e0788",
+      "matches_local": true
+    }
+  ]
+}
