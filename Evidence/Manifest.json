@@ -58,15 +58,16 @@
     "fonts/Lora-Regular.ttf": "822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7"
   },
   "deliverables": {
-    "Validation_Виткова А.А._3-МЗ-4.docx": "09e9fbe15c25866d2916438be129ffbc3885454e5277b5a7953df9674a265160",
-    "Wireframe_Виткова А.А._3-МЗ-4.pdf": "cde3b6bc4123587b01bca5f86fa1df273bb3e922c194eccf68fe111bdf90970a",
+    "Validation_Виткова А.А._3-МЗ-4.docx": "34d98b0d791ef4644a5b9a6309a154363058c8e3aaac0acc3278d867503ae006",
+    "Wireframe_Виткова А.А._3-МЗ-4.pdf": "e1d4aed7a96a48b9a6cdee2e85f21f4e8dd5069d189916c422d5c3614cd22d97",
     "Figma_Виткова А.А._3-МЗ-4.fig": "45e0dac6b63c1882e272777994eef0b26545dad511a6168ae47743d7d8d5466d",
-    "ТЗ_Виткова А.А._3-МЗ-4.docx": "5928a705deb286a240f85bb5d2be0971951226ea888bf77df11ac2b519f92164",
+    "ТЗ_Виткова А.А._3-МЗ-4.docx": "3f5beabfd2d76a22cee08184d6ea52404d8d7e4c83dc4359c963c4deae1d3b71",
     "Site_Виткова А.А._3-МЗ-4.zip": "9b3e6fa984ae3e46747d5d81d41a857f705d8b98f71e079879a66305efa6e970",
     "Мудборд_Виткова А.А._3-МЗ-4.pdf": "9ee2a5104fdf8af57eb8a54b2a559f2be160ac1ba303c036ee810b38dbe3c14c"
   },
   "links": {
     "Links_Виткова А.А._3-МЗ-4.docx": "69083ffaee05d356690e4d6efc86145827b0831907f514b4b07995847f3e7cab",
     "Links_Виткова А.А._3-МЗ-4.txt": "ae61a9374623ad835772ee832c85cc224252fa9f7d2405d64ba3bfbc26b4104a"
-  }
+  },
+  "documentation_revision": "Documentation_revision/Manifest.json"
 }

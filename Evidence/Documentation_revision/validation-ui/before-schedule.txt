@@ -1,0 +1,35 @@
+Nu Html Checker
+
+This tool is an ongoing experiment in better HTML checking, and its behavior remains subject to change
+
+Showing results for schedule.html (checked with vnu 26.12.5)
+Checker Input
+
+Show
+source
+outline
+image report
+errors & warnings only
+
+Check by
+address
+file upload
+text input
+Uploaded files with .xhtml or .xht extensions are parsed using the XML parser.
+
+Use the Message Filtering button below to hide/show particular messages, and to see total counts of errors and warnings.
+Message Filtering
+
+Error: The aria-label attribute must not be specified on any div element unless the element has a role value other than caption, code, deletion, emphasis, generic, insertion, paragraph, presentation, strong, subscript, or superscript.
+
+From line 22, column 3268; to line 22, column 3371
+
+ousel --> <div id="studioCarousel" class="carousel slide" data-bs-interval="false" aria-label="Фотографии студии"><div c
+
+Document checking completed.
+
+Used the HTML parser.
+
+Total execution time 15 milliseconds.
+
+About this checker • Report an issue

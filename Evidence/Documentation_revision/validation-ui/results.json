@@ -1,0 +1,58 @@
+[
+  {
+    "phase": "before",
+    "file": "schedule",
+    "url": "https://validator.w3.org/nu/#file",
+    "title": "Showing results for schedule.html (checked with vnu 26.12.5) - Nu Html Checker",
+    "success": true
+  },
+  {
+    "phase": "after",
+    "file": "index",
+    "url": "https://validator.w3.org/nu/#file",
+    "title": "Showing results for index.html (checked with vnu 26.12.5) - Nu Html Checker",
+    "success": true
+  },
+  {
+    "phase": "after",
+    "file": "about",
+    "url": "https://validator.w3.org/nu/#file",
+    "title": "Showing results for about.html (checked with vnu 26.12.5) - Nu Html Checker",
+    "success": true
+  },
+  {
+    "phase": "after",
+    "file": "directions",
+    "url": "https://validator.w3.org/nu/#file",
+    "title": "Showing results for directions.html (checked with vnu 26.12.5) - Nu Html Checker",
+    "success": true
+  },
+  {
+    "phase": "after",
+    "file": "schedule",
+    "url": "https://validator.w3.org/nu/#file",
+    "title": "Showing results for schedule.html (checked with vnu 26.12.5) - Nu Html Checker",
+    "success": true
+  },
+  {
+    "phase": "after",
+    "file": "booking",
+    "url": "https://validator.w3.org/nu/#file",
+    "title": "Showing results for booking.html (checked with vnu 26.12.5) - Nu Html Checker",
+    "success": true
+  },
+  {
+    "phase": "after",
+    "file": "confirmation",
+    "url": "https://validator.w3.org/nu/#file",
+    "title": "Showing results for confirmation.html (checked with vnu 26.12.5) - Nu Html Checker",
+    "success": true
+  },
+  {
+    "phase": "after",
+    "file": "contacts",
+    "url": "https://validator.w3.org/nu/#file",
+    "title": "Showing results for contacts.html (checked with vnu 26.12.5) - Nu Html Checker",
+    "success": true
+  }
+]

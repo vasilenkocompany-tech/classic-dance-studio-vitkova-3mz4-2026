@@ -1,0 +1,172 @@
+ The W3C CSS Validation Service
+
+W3C CSS Validator results for https://vasilenkocompany-tech.github.io/classic-dance-studio-vitkova-3mz4-2026/css/style.css (CSS level 3)
+
+Jump to: Warnings (110) Validated CSS
+W3C CSS Validator results for https://vasilenkocompany-tech.github.io/classic-dance-studio-vitkova-3mz4-2026/css/style.css (CSS level 3)
+Congratulations! No Error Found.
+
+This document validates as CSS level 3 !
+
+To show your readers that you've taken the care to create an interoperable Web page, you may display this icon on any page that validates. Here is the XHTML you could use to add this icon to your Web page:
+
+<p>
+    <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:88px;height:31px"
+            src="https://jigsaw.w3.org/css-validator/images/vcss"
+            alt="Valid CSS!" />
+    </a>
+</p>
+            
+<p>
+    <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:88px;height:31px"
+            src="https://jigsaw.w3.org/css-validator/images/vcss-blue"
+            alt="Valid CSS!" />
+    </a>
+</p>
+        
+
+(close the img tag with > instead of /> if using HTML <= 4.01)
+
+	Interested in understanding what new technologies are coming out of W3C? Follow @w3cdevs on Mastodon to keep track of what the future looks like!
+
+Donate and help us build better tools for a better web.
+
+If you like, you can download a copy of this image to keep in your local web directory, and change the XHTML fragment above to reference your local image rather than the one on this server.
+
+If you would like to create a link to this page (i.e., this validation result) to make it easier to re-validate this page in the future or to allow others to validate your page, the URI is:
+
+https://jigsaw.w3.org/css-validator/validator?_w3cwafkey=vasilenkocompany-tech.github.io&warning=2
+or
+https://jigsaw.w3.org/css-validator/check/referer (for HTML/XML document only)
+
+
+(Or, you can just add the current page to your bookmarks or hotlist.)
+
+↑ TOP
+
+Warnings (110)
+URI : [empty string]
+0		Redefinition of column-gap
+0		Redefinition of row-gap
+0		Redefinition of column-gap
+0		Redefinition of row-gap
+0		Redefinition of column-gap
+0		Redefinition of row-gap
+0		Redefinition of column-gap
+0		Redefinition of row-gap
+0		Redefinition of border-bottom-width
+0		Redefinition of border-bottom-color
+0		Redefinition of border-bottom-style
+0		Redefinition of column-gap
+0		Redefinition of row-gap
+0		Redefinition of grid-row-start
+0		Redefinition of grid-row-end
+0		Redefinition of column-gap
+0		Redefinition of row-gap
+0		Redefinition of column-gap
+0		Redefinition of row-gap
+URI : https://vasilenkocompany-tech.github.io/classic-dance-studio-vitkova-3mz4-2026/css/style.css
+2		Redefinition of font-family
+2		Redefinition of src
+2		Redefinition of font-style
+2		Redefinition of font-weight
+2		Redefinition of font-display
+3		Redefinition of font-family
+3		Redefinition of src
+3		Redefinition of font-style
+3		Redefinition of font-weight
+3		Redefinition of font-display
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Redefinition of margin-bottom
+5		Redefinition of margin-bottom
+5		Redefinition of margin-bottom
+5		Redefinition of margin-bottom
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		font-family: You are encouraged to offer a generic family as a last alternative
+5		font-family: You are encouraged to offer a generic family as a last alternative
+5		font-family: You are encouraged to offer a generic family as a last alternative
+6		Redefinition of gap
+6		Redefinition of gap
+6		Redefinition of font-size
+6		Redefinition of margin-left
+6		Redefinition of height
+7		Redefinition of min-height
+7		Redefinition of gap
+7		Redefinition of display
+7		Redefinition of display
+7		Redefinition of align-items
+7		Redefinition of gap
+7		Redefinition of font-size
+7		Redefinition of padding-bottom
+7		Redefinition of padding-left
+7		Redefinition of padding-top
+7		Redefinition of padding-right
+7		Redefinition of border-bottom
+7		Redefinition of padding-bottom
+7		Redefinition of padding-left
+7		Redefinition of padding-top
+7		Redefinition of padding-right
+7		Redefinition of align-items
+7		Redefinition of align-items
+7		Redefinition of align-items
+7		Redefinition of height
+7		Redefinition of gap
+7		Redefinition of grid-template-columns
+7		Redefinition of grid-template-columns
+7		Redefinition of grid-template-columns
+7		Redefinition of grid-template-columns
+7		Redefinition of grid-template-rows
+7		Redefinition of height
+7		Redefinition of grid-row
+7		Redefinition of gap
+7		Redefinition of aspect-ratio
+8		Redefinition of font-size
+8		Redefinition of gap
+8		Redefinition of padding-bottom
+8		Redefinition of padding-left
+8		Redefinition of padding-top
+8		Redefinition of padding-right
+8		Redefinition of font-size
+8		Redefinition of padding-bottom
+8		Redefinition of padding-left
+8		Redefinition of padding-top
+8		Redefinition of padding-right
+8		Redefinition of padding-bottom
+8		Redefinition of padding-left
+8		Redefinition of padding-top
+8		Redefinition of padding-right
+8		Redefinition of justify-content
+14		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+
+↑ TOP
+
+Valid CSS information
+
+↑ TOP
+
+Home About Documentation Download Feedback Credits
+
+COPYRIGHT © 2025 WORLD WIDE WEB CONSORTIUM.
+W3C® LIABILITY, TRADEMARK AND PERMISSIVE LICENSE RULES APPLY.

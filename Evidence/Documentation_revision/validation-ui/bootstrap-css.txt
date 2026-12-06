@@ -1,0 +1,640 @@
+ The W3C CSS Validation Service
+
+W3C CSS Validator results for https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css (CSS level 3)
+
+Jump to: Errors (23) Warnings (588) Validated CSS
+W3C CSS Validator results for https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css (CSS level 3)
+Sorry! We found the following errors (23)
+URI : https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css
+5	.form-control::-webkit-file-upload-button	Property pointer-events doesn't exist : none
+5	.form-control::file-selector-button	Property pointer-events doesn't exist : none
+5	.form-check-input:disabled	Property pointer-events doesn't exist : none
+5	.btn-check	Property pointer-events doesn't exist : none
+5	.btn-check:disabled + .btn, .btn-check[disabled] + .btn	Property pointer-events doesn't exist : none
+5	.form-range:disabled	Property pointer-events doesn't exist : none
+5	.form-floating > label	Property pointer-events doesn't exist : none
+5	.btn.disabled, .btn:disabled, fieldset:disabled .btn	Property pointer-events doesn't exist : none
+5	.dropdown-item.disabled, .dropdown-item:disabled	Property pointer-events doesn't exist : none
+5	.nav-link.disabled, .nav-link:disabled	Property pointer-events doesn't exist : none
+5	.disabled > .page-link, .page-link.disabled	Property pointer-events doesn't exist : none
+5	.list-group-item.disabled, .list-group-item:disabled	Property pointer-events doesn't exist : none
+5	.btn-close.disabled, .btn-close:disabled	Property pointer-events doesn't exist : none
+5	.toast	Property pointer-events doesn't exist : auto
+5	.toast-container	Property pointer-events doesn't exist : none
+5	.modal-dialog	Property pointer-events doesn't exist : none
+5	.modal-content	Property pointer-events doesn't exist : auto
+5	.placeholder-wave	Property mask-image doesn't exist : linear-gradient(130deg, #000 55%, rgba(0, 0, 0, 0.8) 75%, #000 95%)
+5	.placeholder-wave	Property mask-size doesn't exist : 200% 100%
+5		Property mask-position doesn't exist : -200% 0%
+5	.icon-link > .bi	Property fill doesn't exist. The closest matching property name is all : currentcolor
+5	.pe-none	Property pointer-events doesn't exist : none
+5	.pe-auto	Property pointer-events doesn't exist : auto
+
+↑ TOP
+
+	Interested in understanding what new technologies are coming out of W3C? Follow @w3cdevs on Mastodon to keep track of what the future looks like!
+
+Donate and help us build better tools for a better web.
+Warnings (588)
+URI : https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		-webkit-text-size-adjust is a vendor extension
+5		-webkit-tap-highlight-color is a vendor extension
+5		-webkit-text-decoration is a vendor extension
+5		-webkit-text-decoration-skip-ink is a vendor extension
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		-webkit-match-parent is a vendor extension
+5		::-webkit-calendar-picker-indicator is a vendor extended pseudo-element
+5		-webkit-appearance is a vendor extension
+5		::-moz-focus-inner is a vendor extended pseudo-element
+5		::-webkit-datetime-edit-day-field is a vendor extended pseudo-element
+5		::-webkit-datetime-edit-fields-wrapper is a vendor extended pseudo-element
+5		::-webkit-datetime-edit-hour-field is a vendor extended pseudo-element
+5		::-webkit-datetime-edit-minute is a vendor extended pseudo-element
+5		::-webkit-datetime-edit-month-field is a vendor extended pseudo-element
+5		::-webkit-datetime-edit-text is a vendor extended pseudo-element
+5		::-webkit-datetime-edit-year-field is a vendor extended pseudo-element
+5		::-webkit-inner-spin-button is a vendor extended pseudo-element
+5		-webkit-appearance is a vendor extension
+5		::-webkit-search-decoration is a vendor extended pseudo-element
+5		-webkit-appearance is a vendor extension
+5		::-webkit-color-swatch-wrapper is a vendor extended pseudo-element
+5		::-webkit-file-upload-button is a vendor extended pseudo-element
+5		-webkit-appearance is a vendor extension
+5		-webkit-appearance is a vendor extension
+5		-webkit-overflow-scrolling is a vendor extension
+5		-webkit-overflow-scrolling is a vendor extension
+5		-webkit-overflow-scrolling is a vendor extension
+5		-webkit-overflow-scrolling is a vendor extension
+5		-webkit-overflow-scrolling is a vendor extension
+5		-webkit-overflow-scrolling is a vendor extension
+5		-webkit-appearance is a vendor extension
+5		-moz-appearance is a vendor extension
+5		::-webkit-date-and-time-value is a vendor extended pseudo-element
+5		::-webkit-datetime-edit is a vendor extended pseudo-element
+5		::-webkit-file-upload-button is a vendor extended pseudo-element
+5		-webkit-margin-end is a vendor extension
+5		-webkit-transition is a vendor extension
+5		-webkit-margin-end is a vendor extension
+5		::-webkit-file-upload-button is a vendor extended pseudo-element
+5		-webkit-transition is a vendor extension
+5		::-webkit-file-upload-button is a vendor extended pseudo-element
+5		::-webkit-file-upload-button is a vendor extended pseudo-element
+5		-webkit-margin-end is a vendor extension
+5		-webkit-margin-end is a vendor extension
+5		::-webkit-file-upload-button is a vendor extended pseudo-element
+5		-webkit-margin-end is a vendor extension
+5		-webkit-margin-end is a vendor extension
+5		::-moz-color-swatch is a vendor extended pseudo-element
+5		::-webkit-color-swatch is a vendor extended pseudo-element
+5		-webkit-appearance is a vendor extension
+5		-moz-appearance is a vendor extension
+5		:-moz-focusring is a vendor extended pseudo-class
+5		-webkit-appearance is a vendor extension
+5		-moz-appearance is a vendor extension
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		-webkit-print-color-adjust is a vendor extension
+5		The property clip is deprecated
+5		-webkit-appearance is a vendor extension
+5		-moz-appearance is a vendor extension
+5		::-webkit-slider-thumb is a vendor extended pseudo-element
+5		::-moz-range-thumb is a vendor extended pseudo-element
+5		::-moz-focus-outer is a vendor extended pseudo-element
+5		::-webkit-slider-thumb is a vendor extended pseudo-element
+5		-webkit-appearance is a vendor extension
+5		-webkit-transition is a vendor extension
+5		::-webkit-slider-thumb is a vendor extended pseudo-element
+5		-webkit-transition is a vendor extension
+5		::-webkit-slider-thumb is a vendor extended pseudo-element
+5		::-webkit-slider-runnable-track is a vendor extended pseudo-element
+5		::-moz-range-thumb is a vendor extended pseudo-element
+5		-moz-appearance is a vendor extension
+5		-moz-transition is a vendor extension
+5		::-moz-range-thumb is a vendor extended pseudo-element
+5		-moz-transition is a vendor extension
+5		::-moz-range-thumb is a vendor extended pseudo-element
+5		::-moz-range-track is a vendor extended pseudo-element
+5		::-webkit-slider-thumb is a vendor extended pseudo-element
+5		::-moz-range-thumb is a vendor extended pseudo-element
+5		:-webkit-autofill is a vendor extended pseudo-class
+5		:-webkit-autofill is a vendor extended pseudo-class
+5		:-webkit-autofill is a vendor extended pseudo-class
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		-webkit-user-select is a vendor extension
+5		-moz-user-select is a vendor extension
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		-webkit-user-select is a vendor extension
+5		-moz-user-select is a vendor extension
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		-webkit-max-content is a vendor extension
+5		-moz-max-content is a vendor extension
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		-webkit-backface-visibility is a vendor extension
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		-webkit-mask-image is a vendor extension
+5		-webkit-mask-size is a vendor extension
+5		-webkit-mask-position is a vendor extension
+5		No declarations in the rule
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-backface-visibility is a vendor extension
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		-webkit-sticky is a vendor extension
+5		-webkit-sticky is a vendor extension
+5		-webkit-sticky is a vendor extension
+5		-webkit-sticky is a vendor extension
+5		-webkit-sticky is a vendor extension
+5		-webkit-sticky is a vendor extension
+5		-webkit-sticky is a vendor extension
+5		-webkit-sticky is a vendor extension
+5		-webkit-sticky is a vendor extension
+5		-webkit-sticky is a vendor extension
+5		-webkit-sticky is a vendor extension
+5		-webkit-sticky is a vendor extension
+5		The property clip is deprecated
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		-webkit-sticky is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		Due to their dynamic nature, CSS variables are currently not statically checked
+5		The value break-word is deprecated
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-text-decoration-color is a vendor extension
+5		-webkit-user-select is a vendor extension
+5		-moz-user-select is a vendor extension
+5		-webkit-user-select is a vendor extension
+5		-moz-user-select is a vendor extension
+5		-webkit-user-select is a vendor extension
+5		-moz-user-select is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-o-object-fit is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5		-moz-column-gap is a vendor extension
+5	.active > .page-link	Same color for background-color and border-color
+5	.btn-check + .btn:hover	Same color for background-color and border-color
+5	.card-header-tabs .nav-link.active	Same color for background-color and border-bottom-color
+5	.form-check-input:checked	Same color for background-color and border-color
+5	.form-check-input[type="checkbox"]:indeterminate	Same color for background-color and border-color
+5	.list-group-item.active	Same color for background-color and border-color
+5	.page-link.active	Same color for background-color and border-color
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of max-width
+5		Redefinition of max-width
+5		Redefinition of max-width
+5		Redefinition of max-width
+5		Redefinition of max-width
+5		Redefinition of max-width
+5		Redefinition of max-width
+5		Redefinition of max-width
+5		Redefinition of max-width
+5		Redefinition of max-width
+5		Redefinition of max-width
+5		Redefinition of max-width
+5		Redefinition of max-width
+5		Redefinition of max-width
+5		Redefinition of transition
+5		Redefinition of transition
+5		Redefinition of transition
+5		Redefinition of transition
+5	.form-check-input	Redefinition of color-adjust
+5		Redefinition of transition
+5		Redefinition of transition
+5		Redefinition of transition
+5		Redefinition of transition
+5		Redefinition of padding-right
+5		Redefinition of padding-right
+5		Redefinition of transition
+5		Redefinition of transition
+5		Redefinition of transition
+5		Redefinition of transition
+5		Redefinition of vertical-align
+5		Redefinition of display
+5		Redefinition of vertical-align
+5		Redefinition of transition
+5		Redefinition of transition
+5		Redefinition of margin-bottom
+5		Redefinition of transition
+5		Redefinition of transition
+5		Redefinition of transition
+5		Redefinition of transition
+5		Redefinition of animation
+5		Redefinition of transition
+5		Redefinition of margin-right
+5		Redefinition of margin-left
+5	.tooltip	Redefinition of text-align
+5	.popover	Redefinition of text-align
+5		Redefinition of transition
+5		Redefinition of transition
+5		Redefinition of transition
+5		Redefinition of transition
+5		Redefinition of transition
+5		Redefinition of transition
+5		Redefinition of border-right-color
+5		Redefinition of transition
+5		Redefinition of background-color
+5		Redefinition of transition
+5		Redefinition of background-color
+5		Redefinition of transition
+5		Redefinition of background-color
+5		Redefinition of transition
+5		Redefinition of background-color
+5		Redefinition of transition
+5		Redefinition of background-color
+5		Redefinition of transition
+5		Redefinition of opacity
+5		Redefinition of transition
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		Redefinition of font-size
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5	.btn	font-family: You are encouraged to offer a generic family as a last alternative
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5	.font-monospace	font-family: You are encouraged to offer a generic family as a last alternative
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5	.popover	font-family: You are encouraged to offer a generic family as a last alternative
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5	.tooltip	font-family: You are encouraged to offer a generic family as a last alternative
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5	body	font-family: You are encouraged to offer a generic family as a last alternative
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5	code	font-family: You are encouraged to offer a generic family as a last alternative
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5	kbd	font-family: You are encouraged to offer a generic family as a last alternative
+5	pre	font-family: You are encouraged to offer a generic family as a last alternative
+5		You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.
+5	samp	font-family: You are encouraged to offer a generic family as a last alternative
+URI : [empty string]
+0		Redefinition of border-top-width
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of border-top-width
+0		Redefinition of border-bottom-width
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+0		Redefinition of transition-property
+
+↑ TOP
+
+Valid CSS information
+@charset "UTF-8";
+
+↑ TOP
+
+Home About Documentation Download Feedback Credits
+
+COPYRIGHT © 2025 WORLD WIDE WEB CONSORTIUM.
+W3C® LIABILITY, TRADEMARK AND PERMISSIVE LICENSE RULES APPLY.

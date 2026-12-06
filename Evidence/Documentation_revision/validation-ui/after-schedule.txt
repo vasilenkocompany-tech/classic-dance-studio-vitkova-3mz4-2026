@@ -1,0 +1,26 @@
+Nu Html Checker
+
+This tool is an ongoing experiment in better HTML checking, and its behavior remains subject to change
+
+Showing results for schedule.html (checked with vnu 26.12.5)
+Checker Input
+
+Show
+source
+outline
+image report
+errors & warnings only
+
+Check by
+address
+file upload
+text input
+Uploaded files with .xhtml or .xht extensions are parsed using the XML parser.
+
+Document checking completed. No errors or warnings to show.
+
+Used the HTML parser.
+
+Total execution time 18 milliseconds.
+
+About this checker • Report an issue
